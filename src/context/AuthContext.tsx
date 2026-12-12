@@ -1,6 +1,6 @@
-import React, { createContext, useEffect, useMemo, useState, ReactNode } from "react"
-import { onAuthStateChanged, User } from "firebase/auth"
 import { auth } from "@/service/firebase"
+import { onAuthStateChanged, User } from "firebase/auth"
+import { createContext, ReactNode, useEffect, useMemo, useState } from "react"
 
 interface AuthContextType {
   user: User | null
