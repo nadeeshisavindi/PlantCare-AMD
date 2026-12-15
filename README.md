@@ -20,8 +20,11 @@ expo SDK 58, Expo Router, ts, nativeWind, firebase authentication, firestore
 4. install and run:
    
  npm install
+ 
    $env:EXPO_TOKEN="we_2rNH9XKkON09QH6-S2Wda6bflZA5YjVxoBBp-"
+   
    npm expo whoami
+   
    npx expo start
    
 5. Scan the QR code with Expo Go.
